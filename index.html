@@ -1959,7 +1959,7 @@
                         submitBtn.disabled = true;
 
                         try {
-                            const response = await fetch('/api/pix', {
+                            const response = await fetch('api/pix.php', {
                                 method: 'POST',
                                 headers: { 'Content-Type': 'application/json' },
                                 body: JSON.stringify({ amount: amount })
